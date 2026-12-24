@@ -4,4 +4,4 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - run: ecoh "ok"
+      - run: echo "ok"
